@@ -1,20 +1,49 @@
+<p align="center">
+  <img src="docs/radiiflow-banner.svg" alt="RadiiFlow Estimator — a steel spiral stair with an orange helical handrail" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-e0592a?style=flat-square">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D-333333?style=flat-square">
+  <img alt="Go 1.22+" src="https://img.shields.io/badge/Go-1.22%2B-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white">
+  <img alt="Local first" src="https://img.shields.io/badge/Local-first-ef762d?style=flat-square">
+</p>
+
 # RadiiFlow Estimator
 
-![version](https://img.shields.io/badge/version-0.1.0-e0592a)
+**Should you build the spiral stair in your shop or buy a kit?** Lay out the stair once, inspect it in 3D and compare both prices side by side. Select either estimate to use it for the bid.
 
-**RadiiFlow — curved rail & stair estimator.** The third Flow estimator, beside [RailFlow](https://github.com/meistro57/RailFlow) and [StairFlow](https://github.com/meistro57/StairFlow), for the work that lives on a radius: spiral stairs first, then helical rails and stairs, then curved guardrails.
+RadiiFlow shares [FlowCore](https://github.com/meistro57/FlowCore) with [RailFlow](https://github.com/meistro57/RailFlow) and [StairFlow](https://github.com/meistro57/StairFlow). This release covers spiral stairs, including the rolled helical handrail.
 
-Built on [FlowCore](https://github.com/meistro57/FlowCore), the shared base under the Flow estimators.
+> [!IMPORTANT]
+> **All prices are placeholders.** Enter current kit prices, roller quotes and shop rates before bidding. Keep shop data in `private/` and out of Git.
 
-## What it does (0.1.0 — spiral stairs)
+## Run it
 
-- **Lay out** a spiral stair from floor-to-floor, diameter, tread angle and riser limit. It solves the risers, rotation to the landing, treads per turn, floor opening and helical rail length.
-- **See it in 3D** — column, pie treads, balusters, the rolled helical rail, top landing, landing rail, upper floor and well rail.
-- **Price it two ways, side by side:** fabricate it in the shop, or buy out a kit. Click either one to make it the bid.
-- **Roll it out or in:** the helical rail goes to an outside roller or the shop's own bender, picked per job.
-- **Screen it** against IRC 2018+, IBC or OSHA: clear width, riser, tread depth (walkline or 12" from the narrow edge), headroom, handrail height, baluster opening, landing width. *Screening only — not engineering.*
+From the project folder, run `run.bat` on Windows or `./run.sh` on macOS or Linux. Open the URL printed in the terminal. Both servers start at port **8092** and try the next free port if it’s busy.
 
-Every price ships as a **placeholder**. Load real kit prices, roller quotes and shop rates before bidding, and keep them out of git (`private/`).
+| Where you work | How to start | Where bids and the parts library live |
+|---|---|---|
+| Across the shop | Run the launcher with Go 1.22+ installed | On the Go server, shared over the shop network |
+| In one browser | Run `python serve.py` with Python 3 | In that browser’s local storage |
+
+Without Go, the launcher uses Python. You can export a bid to a file and import it in another browser.
+
+## From layout to bid
+
+1. **Set the rise and diameter.** Enter the floor-to-floor height, diameter, tread angle and riser limit. Choose the turn direction, column size and either welded treads or stacked hub sleeves.
+2. **Check the fit in 3D.** Follow the climb to the landing. Review the riser count, treads per turn, rotation, floor opening and well rail as you adjust the layout.
+3. **Review the takeoff.** Check linear stock, plate, purchased parts and weights. The rolled rail has its own dimensions, including diameter, rise, sweep, length and piece count based on 21′ stock.
+4. **Compare the two estimates.** Both include installation, delivery, overhead and profit. Select the option you want to bid.
+
+| Fabricate in the shop | Buy a kit |
+|---|---|
+| Price material, waste, shop labor, drafting, finish and rolling. | Price the kit by diameter and tread count, then add freight and an allowance for modifications. |
+| Compare an outside roller’s quote with setup and bending time at your shop rate. | Check the supplier’s current price against the same stair layout. |
+
+### Code screening
+
+Choose IRC 2018+, IBC or OSHA to screen clear width, riser height, tread depth, headroom, handrail height, baluster openings and landing width. **These checks are preliminary screening only. They do not replace engineering review.**
 
 ### How a spiral is modeled
 
@@ -30,17 +59,17 @@ Every price ships as a **placeholder**. Load real kit prices, roller quotes and 
 - Curved balcony guardrails
 - Proposal sheet and shop data import (via FlowCore's estimating layer)
 
-## Run it
-
-| | Shop server (Go) | Static (Python) |
-|---|---|---|
-| Start | `./run.sh` / `run.bat` with Go installed | `python serve.py` |
-| Bids | shared by every estimator on the LAN | saved in each browser |
-| Port | 8092 (next free one if busy) | 8092 (next free one if busy) |
-
 ## Develop
 
-- `npm test` — Node 18+, no installs. The pipeline is `resolveSpiral()` (`js/spiral.js`) → `buildModel()` (`js/geometry.js`) → `estimate()` (`js/estimate.js`) → `codeCheck()` (`js/codecheck.js`); all four are pure and tested directly.
+Run `npm test` with Node.js 18 or newer. No package installation is required.
+
+| Function | Purpose |
+|---|---|
+| [`resolveSpiral()`](js/spiral.js) | Calculate the stair layout. |
+| [`buildModel()`](js/geometry.js) | Turn the layout into a material takeoff and rolled members. |
+| [`estimate()`](js/estimate.js) | Price fabrication and kit options. |
+| [`codeCheck()`](js/codecheck.js) | Screen the layout against the selected rules. |
+
 - Rules for every change are in [`CLAUDE.md`](CLAUDE.md): changelog entries, version bumps, no shop data, feet-inch units.
 - GitHub Pages (optional): move [`docs/deploy-pages.yml.example`](docs/deploy-pages.yml.example) to `.github/workflows/deploy-pages.yml`. It publishes only the web files, never the servers.
 
