@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">RadiiFlow Estimator</title><desc id="desc">An orange handrail spirals around steel treads beside the RadiiFlow wordmark.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10151a"/><stop offset="1" stop-color="#242d35"/></linearGradient>
+ <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d5dee5"/><stop offset="1" stop-color="#8e9eab"/></linearGradient>
+ <linearGradient id="fire" x2="0" y2="1"><stop stop-color="#ffc05e"/><stop offset="1" stop-color="#ed6325"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ca6b9" stroke-opacity=".09"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="298" rx="18" fill="url(#bg)" stroke="#394955" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#grid)"/>
+<path d="M42 60V36h24M1158 60V36h-24M42 240v24h24M1158 240v24h-24" fill="none" stroke="#e97837" stroke-width="2"/>
+<g transform="translate(183 149) scale(.22) translate(-625 -607)">
+  <defs>
+    <linearGradient id="post"><stop stop-color="#687787"/><stop offset=".38" stop-color="#f9fcff"/><stop offset="1" stop-color="#81909f"/></linearGradient>
+  </defs>
+  <path d="M707 106V265M795 125V278M861 143V335M925 169V357M989 233V498" stroke="#97aabb" stroke-width="12"/>
+  <g fill="#667889">
+    <path d="M650 305 840 280V315L650 345Z M650 360 940 350V386L650 400Z M650 427 984 435V476L650 461Z M650 493 997 497V535Q979 568 930 580L650 533Z"/>
+    <path d="M652 568 929 595V632L825 674 652 612Z M230 951 600 935V970L230 1020Z M251 834 600 855V892L251 885Z M368 749 600 778V820L368 784Z"/>
+  </g>
+  <g fill="#d1dae4">
+    <path d="M650 238 840 280 650 314Z M650 344 840 316 940 350 650 370Z M650 417 925 390Q982 405 984 435L650 438Z M650 483 997 497Q984 529 930 544L650 501Z"/>
+    <path d="M652 547 929 595 825 638 652 574Z M230 987Q247 931 300 919L600 922 600 935Z M251 858Q300 817 366 804L600 848V862Z M368 749 500 714 600 757V786Z"/>
+  </g>
+  <rect x="557" y="1092" width="140" height="58" rx="28" fill="url(#post)"/>
+  <rect x="582" y="76" width="90" height="1040" rx="10" fill="url(#post)"/>
+  <ellipse cx="627" cy="76" rx="45" ry="12" fill="#e4ebf1"/>
+  <path d="M229 1063 327 1114 617 1013V1046L327 1155 229 1104Z M513 671 662 647 820 690V726L647 762 513 708Z" fill="#7c8c9d"/>
+  <path d="M229 1063 610 1000 617 1013 327 1114Z M513 671 662 647 820 690 647 726Z" fill="#d9e3ec"/>
+  <path d="M232 777V1063M270 652V1084M332 594V825M400 553V741M483 519V720M555 493V665M647 454V725M748 412V704M844 363V630M921 318V596M971 266V522" stroke="#b6c6d6" stroke-width="13"/>
+  <path d="M691 102C1048 138 1101 282 773 413S66 626 311 903Q324 920 324 975V1140" fill="none" stroke="url(#fire)" stroke-width="42" stroke-linecap="round"/>
+</g>
+<path d="M329 56V244" stroke="#586975" stroke-width="1"/>
+<text x="368" y="151" font-family="Arial,Helvetica,sans-serif" font-size="105" font-weight="800" font-style="italic" letter-spacing="-5"><tspan fill="url(#steel)">Radii</tspan><tspan fill="url(#fire)">Flow</tspan></text>
+<path d="M371 172H1117" stroke="#e97837" stroke-width="2"/>
+<text x="375" y="209" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="bold" letter-spacing="3.1" fill="#e3e9ef">LAY OUT  /  ESTIMATE  /  FABRICATE</text>
+<text x="375" y="239" font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#aabac5">Spiral stair layout, material takeoff and bid comparison.</text>
+<text x="1120" y="263" text-anchor="end" font-family="monospace" font-size="11" letter-spacing="1.5" fill="#8294a2">LOCAL FIRST  •  SHOP BUILT</text>
+</svg>
