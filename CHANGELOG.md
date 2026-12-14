@@ -9,7 +9,7 @@ Every change adds a line under **[Unreleased]** (Added / Changed / Fixed), in pl
 ## [Unreleased]
 
 ### Changed
-- Added a spiral stair banner and updated the README with setup, bid storage and pricing guidance.
+- Added a spiral stair banner and a link to open RadiiFlow in the browser. Updated the README with setup, bid storage and pricing guidance.
 
 ## [0.1.0] — 2026-12-14
 
