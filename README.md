@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <a href="https://meistro57.github.io/RadiiFlow/"><strong>Open RadiiFlow in your browser ↗</strong></a>
+</p>
+
+<p align="center">
   <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-e0592a?style=flat-square">
   <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D-333333?style=flat-square">
   <img alt="Go 1.22+" src="https://img.shields.io/badge/Go-1.22%2B-00ADD8?style=flat-square&amp;logo=go&amp;logoColor=white">
