@@ -1,6 +1,6 @@
 {
   "name": "radiiflow",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "private": true,
   "description": "RadiiFlow — curved rail & stair estimator (spiral stairs first). Static web app on FlowCore; tests use Node's built-in runner, no dependencies.",
   "type": "module",

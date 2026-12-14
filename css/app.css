@@ -278,7 +278,8 @@ dialog.narrow { width: min(560px, calc(100vw - 32px)); }
 .md p { margin: 6px 0; }
 .md ul { margin: 4px 0 10px; padding-left: 20px; }
 .md li { margin: 3px 0; }
-.md code { padding: 1px 4px; border-radius: 4px; background: var(--sheet-2); font: 12.5px ui-monospace, Consolas, monospace; }\n.md a { color: var(--blue); text-underline-offset: 2px; }
+.md code { padding: 1px 4px; border-radius: 4px; background: var(--sheet-2); font: 12.5px ui-monospace, Consolas, monospace; }
+.md a { color: var(--blue); text-underline-offset: 2px; }
 .dlg .tabs { padding: 0 20px; }
 .lib-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
 .lib-tools .inp { width: auto; height: 36px; font-size: 14px; }
@@ -363,3 +364,24 @@ dialog.narrow { width: min(560px, calc(100vw - 32px)); }
 .bigfig { font: 700 22px/1.1 var(--font-c); font-variant-numeric: tabular-nums; padding-top: 6px; color: var(--ink); }
 .help { font-size: 13px; color: var(--ink-3); margin-top: 6px; }
 .info a { color: var(--blue); }
+
+/* ---------------- RadiiFlow ---------------- */
+.sec { margin: 18px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.sec:first-child { border-top: 0; padding-top: 0; margin-top: 6px; }
+.sec > h3 { margin: 0 0 2px; font: 700 13px var(--font-c); color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
+.sec .row2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 12px; }
+.facts { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 10px; font-size: 13.5px; margin: 10px 0 0; padding: 10px 12px; border-radius: 9px; background: var(--sheet-2); }
+.facts .n { text-align: right; font-family: var(--font-c); font-variant-numeric: tabular-nums; font-weight: 600; }
+.bd { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.bd td { padding: 6px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.bd td.n { text-align: right; white-space: nowrap; padding-left: 10px; }
+.bd small { display: block; color: var(--ink-3); font-size: 12px; }
+.bd tr.tot td { font-weight: 700; border-bottom: 0; padding-top: 8px; }
+.vs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+.vs button { text-align: left; border: 1px solid var(--line-2); background: var(--sheet); border-radius: 9px; padding: 8px 10px; cursor: pointer; color: var(--ink); }
+.vs button[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.vs b { display: block; font: 700 19px var(--font-c); font-variant-numeric: tabular-nums; }
+.vs span { font-size: 12px; color: var(--ink-3); }
+.dim3 { font: 600 12px var(--font-c); background: color-mix(in srgb, var(--sheet) 88%, transparent); color: var(--ink); border: 1px solid var(--line-2); padding: 2px 6px; border-radius: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.dim3.accent { color: var(--accent); border-color: var(--accent); }
+.tbtn.lbl { font-weight: 500; }

@@ -6,5 +6,5 @@
 // package.json, main.go and CHANGELOG.md must match — test/version.test.mjs enforces it.
 // To release: bump here + package.json + main.go, add a CHANGELOG entry, tag vX.Y.Z.
 
-export const VERSION = '0.0.1';
+export const VERSION = '0.1.0';
 export const RELEASE_URL = `https://github.com/meistro57/RadiiFlow/releases/tag/v${VERSION}`;
