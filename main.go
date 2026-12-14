@@ -25,7 +25,7 @@ import (
 //go:embed index.html css js vendor fonts CHANGELOG.md
 var webFS embed.FS
 
-const version = "0.0.1" // keep in step with js/version.js (test/version.test.mjs)
+const version = "0.1.0" // keep in step with js/version.js (test/version.test.mjs)
 
 func main() {
 	flowserver.Run(flowserver.App{
